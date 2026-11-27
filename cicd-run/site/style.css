@@ -1,0 +1,4 @@
+body { margin: 0; background: #e8f0ea; color: #1b3a2f; font: 22px/1.6 system-ui, sans-serif; }
+main { max-width: 720px; margin: 12vh auto; padding: 44px; background: white; border-radius: 16px; }
+h1 { font-size: 38px; line-height: 1.2; }
+.label { color: #1f6b4a; font-size: 14px; letter-spacing: 2px; }
